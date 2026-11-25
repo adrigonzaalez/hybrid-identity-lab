@@ -1,0 +1,8 @@
+*.iso
+*.vhd
+*.vhdx
+*.tfstate
+*.tfstate.*
+.terraform/
+*.tfvars
+secretos.txt
